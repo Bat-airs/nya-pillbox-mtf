@@ -61,6 +61,10 @@ blender --background --python models/progynova/verify_model.py
 
 重建会更新对应目录中的模型和预览图。其余两款替换目录名即可。
 
+## 一起添置小药盒
+
+欢迎 Fork 后提交 Pull Request，所有修改申请需经 **@Bat-airs** 审核同意才能合并。具体步骤见 [贡献指南](CONTRIBUTING.md)。
+
 ## 许可与署名
 
 - 作者有权授权的原创模型、UV、场景和文档贡献，以其存在相应权利为限，采用 [CC BY 4.0](LICENSE)。署名请使用 **Bat-airs**，并链接到本仓库、保留许可信息及注明修改。
