@@ -101,6 +101,56 @@
       "sha256": "2201d18de360fda9b9e8a9064b44028c7c058b7e31178ed445b2043782c2f8f4"
     },
     {
+      "path": "models/thai-progynova/textures/back.png",
+      "bytes": 1081170,
+      "sha256": "774f303215d1db6051dc346134334dcbaaa6b5387925cb6f02e9888abf5bcc60"
+    },
+    {
+      "path": "models/thai-progynova/textures/bottom.png",
+      "bytes": 474313,
+      "sha256": "fe773edb652decb7633e0df1b76e1ee2ec4867deab8e58cc4d558325f3837880"
+    },
+    {
+      "path": "models/thai-progynova/textures/front.png",
+      "bytes": 1165216,
+      "sha256": "0a4fe4f6008dad031a5809fda6ea88ed7f45cf565579da138af93065798d5ce8"
+    },
+    {
+      "path": "models/thai-progynova/textures/left.png",
+      "bytes": 9585,
+      "sha256": "1502399443fd8f3926b29fee425b8eb1ad72c6a7adb3f597ea326164b2152d15"
+    },
+    {
+      "path": "models/thai-progynova/textures/right.png",
+      "bytes": 9585,
+      "sha256": "1502399443fd8f3926b29fee425b8eb1ad72c6a7adb3f597ea326164b2152d15"
+    },
+    {
+      "path": "models/thai-progynova/textures/top.png",
+      "bytes": 741430,
+      "sha256": "df243458b03b122b706743fa1ba01fead5b730dbc75b0dbcd32e521fec1ab50d"
+    },
+    {
+      "path": "models/thai-progynova/正面预览.png",
+      "bytes": 1732120,
+      "sha256": "61bfe0c21114edcd7743a4c687329c1da5819efb0043cab99f56aa90f3ac3512"
+    },
+    {
+      "path": "models/thai-progynova/泰补.blend",
+      "bytes": 3570145,
+      "sha256": "09a215e2caf66971c83141e2def7d719165acd217bb52e90e45b6cd6bb06cb95"
+    },
+    {
+      "path": "models/thai-progynova/泰补.glb",
+      "bytes": 3501556,
+      "sha256": "70681cecb06d4430cc2765c96e421fb43a944ff6811873266fd7b971f9c2d717"
+    },
+    {
+      "path": "models/thai-progynova/背面预览.png",
+      "bytes": 1712259,
+      "sha256": "63b118ee35fcc5c157d789aa72a7f378fcf630880291c4e1b2b0d6ce5290ba22"
+    },
+    {
       "path": "models/xianjing/textures/back.png",
       "bytes": 1400450,
       "sha256": "d753d558ec215b24a9133f49ce8e54a75ec9df08117da7eb17cf32946745469b"

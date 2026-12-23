@@ -1,0 +1,1 @@
+VERIFY_OK: GLB reimported; 1 mesh; 6 materials; 6 embedded textures; dimensions [33.3, 75.4, 100.0] mm; UV present

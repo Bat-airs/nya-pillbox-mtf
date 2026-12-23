@@ -11,6 +11,7 @@
 | 补佳乐 Progynova | [下载 GLB](models/progynova/补佳乐.glb) | [下载 .blend](models/progynova/补佳乐.blend) | 六面扫描，按素材方位标注对应 |
 | 色普龙 Androcur | [下载 GLB](models/androcur/色普龙.glb) | [下载 .blend](models/androcur/色普龙.blend) | 正、背、上、下为扫描；左右端面为素色纸面 |
 | 仙静 | [下载 GLB](models/xianjing/仙静.glb) | [下载 .blend](models/xianjing/仙静.blend) | 六面扫描；未标注的窄面方位按比例推定 |
+| 泰补 Progynova 2 mg | [下载 GLB](models/thai-progynova/泰补.glb) | [下载 .blend](models/thai-progynova/泰补.blend) | 正、背、上、下为扫描；左右端面为素色纸面 |
 
 ### 补佳乐
 
@@ -30,6 +31,12 @@
 
 [背面预览](models/xianjing/背面预览.png) · [模型说明](models/xianjing/README.md)
 
+### 泰补
+
+![泰补模型正面预览](models/thai-progynova/正面预览.png)
+
+[背面预览](models/thai-progynova/背面预览.png) · [模型说明](models/thai-progynova/README.md)
+
 ## 只想转着看看？
 
 1. 下载所需的 `.glb` 文件。在 GitHub 文件页点击 **Download raw file**，也可以下载整个仓库的 ZIP。
@@ -45,6 +52,7 @@ GLB 中已经内嵌贴图，不需要再单独下载纹理。`.blend` 工程也�
 | 补佳乐 | 90 × 91.4 × 19.3 mm |
 | 色普龙 | 120 × 46.9 × 39 mm |
 | 仙静 | 90 × 71.5 × 20 mm |
+| 泰补 | 100 × 75.4 × 33.3 mm |
 
 尺寸根据扫描图比例估算，没有实测标尺。模型用于外观展示，未制作内部药板、纸张厚度结构或可展开盒盖。各盒面来源和方向假设见对应模型说明。
 
@@ -59,7 +67,7 @@ blender --background --python models/progynova/build_model.py
 blender --background --python models/progynova/verify_model.py
 ```
 
-重建会更新对应目录中的模型和预览图。其余两款替换目录名即可。
+重建会更新对应目录中的模型和预览图。其他模型替换目录名即可。
 
 ## 一起添置小药盒
 
