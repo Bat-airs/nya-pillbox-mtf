@@ -1,0 +1,6 @@
+*.glb binary
+*.blend binary
+*.png binary
+*.jpg binary
+*.py text eol=lf
+*.md text eol=lf

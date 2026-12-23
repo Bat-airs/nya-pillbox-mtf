@@ -1,0 +1,154 @@
+{
+  "assets": [
+    {
+      "path": "models/androcur/textures/back.png",
+      "bytes": 2297118,
+      "sha256": "8368803a0ff024c377f6c666db9a239ccfe83da255bb3ab301c7c712c2821464"
+    },
+    {
+      "path": "models/androcur/textures/bottom.png",
+      "bytes": 654950,
+      "sha256": "f88ca1521f42b74192a62c49d0402aab8699eb61fb90e30cd05003aaa2f344c3"
+    },
+    {
+      "path": "models/androcur/textures/front.png",
+      "bytes": 1237891,
+      "sha256": "f21f65c4d82ac1125c65d1f53cf8465f66de152dc0425ae6b79f48a55437d522"
+    },
+    {
+      "path": "models/androcur/textures/left.png",
+      "bytes": 4715,
+      "sha256": "401375116a7f4ab32ba22dafcc471e4f00fd9c4fc33bb841578a2b1b44c33c7d"
+    },
+    {
+      "path": "models/androcur/textures/right.png",
+      "bytes": 4715,
+      "sha256": "401375116a7f4ab32ba22dafcc471e4f00fd9c4fc33bb841578a2b1b44c33c7d"
+    },
+    {
+      "path": "models/androcur/textures/top.png",
+      "bytes": 707025,
+      "sha256": "a2462c876d9b1bf427dd697b732def5aebe21f9c51194480e244a9803994d809"
+    },
+    {
+      "path": "models/androcur/正面预览.png",
+      "bytes": 1560487,
+      "sha256": "831fecb7be3b1246722083d514076be691036bbcaceb987d3d8c8f3d3591fd81"
+    },
+    {
+      "path": "models/androcur/背面预览.png",
+      "bytes": 1699514,
+      "sha256": "a8c70190f97dbf16c9e86685e12c792dceb904322f7bb814dc6ed44dbf10d5c5"
+    },
+    {
+      "path": "models/androcur/色普龙.blend",
+      "bytes": 4992899,
+      "sha256": "86e5eb4cda3544fa3c7e5f1669d35eecf551d351d5a783dc9ed124be31c77d4a"
+    },
+    {
+      "path": "models/androcur/色普龙.glb",
+      "bytes": 4926644,
+      "sha256": "28df0012ecf3426ae659c422b449d3f655aa2f7224fd0f01d4056683036b5498"
+    },
+    {
+      "path": "models/progynova/textures/back.png",
+      "bytes": 1313649,
+      "sha256": "c4ea3ea047448ccff457cbcd8d1e1f669c417635c5a413e1735e1319596d095d"
+    },
+    {
+      "path": "models/progynova/textures/bottom.png",
+      "bytes": 97903,
+      "sha256": "5f06925c7b462f5856b7694eb7af9b3d3fe8ae15c6f24baab418aa0bf36cf2b3"
+    },
+    {
+      "path": "models/progynova/textures/front.png",
+      "bytes": 1168499,
+      "sha256": "327537bc6984960ba5f8bc2e1a6f11f1a7c83b0a84cddc1d41d86dad0afd6657"
+    },
+    {
+      "path": "models/progynova/textures/left.png",
+      "bytes": 52670,
+      "sha256": "ce2463fe0265ef306ea275af2cc00dd316c1b4be1aa2bca25eb8697154bbaf85"
+    },
+    {
+      "path": "models/progynova/textures/right.png",
+      "bytes": 199132,
+      "sha256": "824b841c90c849bc70e980386eba3386204a12bc422b5a8d277907899925c34d"
+    },
+    {
+      "path": "models/progynova/textures/top.png",
+      "bytes": 123095,
+      "sha256": "0b62b1cb05755a82820fd1028b80dd0ce5abdf7b7b7bca520f262563b53329ff"
+    },
+    {
+      "path": "models/progynova/正面预览.png",
+      "bytes": 1805922,
+      "sha256": "f24c31d34e3ba2ba7c3704c361fa63f921b3e4851b6363ee32c2a97fe381a182"
+    },
+    {
+      "path": "models/progynova/背面预览.png",
+      "bytes": 1810339,
+      "sha256": "b38af128ca374fae43fe87bea2a35b9f70640332ba0f55cf8a4ded3c8f433707"
+    },
+    {
+      "path": "models/progynova/补佳乐.blend",
+      "bytes": 3051076,
+      "sha256": "f9f9edfb9b235bf2b519b79817dd3b2763a211dba90dc6f4aa7330070668b0fe"
+    },
+    {
+      "path": "models/progynova/补佳乐.glb",
+      "bytes": 2975184,
+      "sha256": "2201d18de360fda9b9e8a9064b44028c7c058b7e31178ed445b2043782c2f8f4"
+    },
+    {
+      "path": "models/xianjing/textures/back.png",
+      "bytes": 1400450,
+      "sha256": "d753d558ec215b24a9133f49ce8e54a75ec9df08117da7eb17cf32946745469b"
+    },
+    {
+      "path": "models/xianjing/textures/bottom.png",
+      "bytes": 301072,
+      "sha256": "d30d920f5aa99feaa35a33ccd7e0dc9a626f474606acf518321432891db04099"
+    },
+    {
+      "path": "models/xianjing/textures/front.png",
+      "bytes": 870065,
+      "sha256": "45fa95285dfdf3d1499e9394a9d1438fd7d1378d220e11575c232cdd6c1d333a"
+    },
+    {
+      "path": "models/xianjing/textures/left.png",
+      "bytes": 243787,
+      "sha256": "d5697cef34df07fa88c4a19862a19f4c66196220a7a27c2c7b1010f35dcac183"
+    },
+    {
+      "path": "models/xianjing/textures/right.png",
+      "bytes": 319079,
+      "sha256": "73781e14e2df45f7040ebfba6aeff4706735002fb9c184e4ef30f26b69accccc"
+    },
+    {
+      "path": "models/xianjing/textures/top.png",
+      "bytes": 514342,
+      "sha256": "db694dd0748f780092f4b3e060dde749c0ac37ba1adc77c816356a56246ad874"
+    },
+    {
+      "path": "models/xianjing/仙静.blend",
+      "bytes": 3721400,
+      "sha256": "1c8e0c9840975da20649d30811992823f4ea4dea36d590e9985f195a840f405f"
+    },
+    {
+      "path": "models/xianjing/仙静.glb",
+      "bytes": 3669084,
+      "sha256": "f7eda44e2e667cd3d0faf69717542095122ce82003aa8e05b2931ad52407d16c"
+    },
+    {
+      "path": "models/xianjing/正面预览.png",
+      "bytes": 1811434,
+      "sha256": "a0cabc113000ff37e5bdf2cd355a70fd6e69d7387409318cddab3ed825ba9559"
+    },
+    {
+      "path": "models/xianjing/背面预览.png",
+      "bytes": 1844610,
+      "sha256": "cad07bdc36b9b2c91ce2bda7eacdfa252b1e038927e102448a366e32bd7296f5"
+    }
+  ]
+}
