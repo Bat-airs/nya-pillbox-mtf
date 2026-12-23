@@ -52,7 +52,7 @@ bpy.ops.object.modifier_apply(modifier=bev.name)
 normal = box.modifiers.new('Weighted corner normals', 'WEIGHTED_NORMAL')
 normal.keep_sharp = True
 bpy.ops.object.modifier_apply(modifier=normal.name)
-bpy.ops.export_scene.gltf(filepath=str(root/'泰补.glb'), export_format='GLB', use_selection=True, export_extras=True)
+bpy.ops.export_scene.gltf(filepath=str(root/'thai-progynova.glb'), export_format='GLB', use_selection=True, export_extras=True)
 
 bpy.ops.mesh.primitive_plane_add(size=200, location=(0,0,-.00025))
 ground = bpy.context.object
@@ -93,7 +93,7 @@ scene.world.color = (.18,.18,.18)
 scene.view_settings.view_transform = 'AgX'
 scene.view_settings.look = 'AgX - Medium High Contrast'
 scene.render.image_settings.file_format = 'PNG'
-scene.render.filepath = str(root/'正面预览.png')
+scene.render.filepath = str(root/'preview-front.png')
 bpy.ops.object.select_all(action='DESELECT')
 box.select_set(True)
 bpy.context.view_layer.objects.active = box
@@ -104,10 +104,10 @@ for a in bpy.data.screens:
             ar.spaces.active.region_3d.view_location = (0,0,H/2)
             ar.spaces.active.clip_start = .001
             ar.spaces.active.shading.type = 'MATERIAL'
-bpy.ops.wm.save_as_mainfile(filepath=str(root/'泰补.blend'))
+bpy.ops.wm.save_as_mainfile(filepath=str(root/'thai-progynova.blend'))
 bpy.ops.render.render(write_still=True)
 cam.location = (-.145,.235,.135)
 aim(cam, (0,0,H*.51))
-scene.render.filepath = str(root/'背面预览.png')
+scene.render.filepath = str(root/'preview-back.png')
 bpy.ops.render.render(write_still=True)
 print('BUILD_OK: blend + GLB + front/back previews')

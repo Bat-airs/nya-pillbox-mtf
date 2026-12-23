@@ -1,16 +1,24 @@
-# 来给小药盒添点东西吧 🎀
+# 来给小药盒添点东西吧 / Contributing 🎀
 
 欢迎提交新模型、修正贴图、改进说明，或通过 Issue 提出建议。
 
-## 提交修改
+New models, texture corrections, documentation improvements and suggestions through issues are welcome.
 
-1. Fork 本仓库，在自己的仓库中创建分支。
-2. 完成修改，说明素材来源、盒面对应关系和尺寸依据。
-3. 向本仓库的 `main` 分支发起 Pull Request，描述改动并尽量附上预览图。
-4. 等待仓库维护者 **@Bat-airs** 审核同意后合并。
+## 提交修改 / Submitting changes
 
-`main` 分支要求通过 Pull Request 和代码所有者审核。新的提交会使已有审核失效，需要重新审核。仓库所有者保留管理员权限。
+1. Fork 本仓库并创建分支。 / Fork this repository and create a branch.
+2. 完成修改，说明素材来源、盒面对应关系和尺寸依据。 / Make your changes and document sources, face assignments and dimension estimates.
+3. 向 `main` 提交 Pull Request，描述改动并尽量附预览。 / Open a pull request against `main`, describing the changes and including previews when possible.
+4. 等待 **@Bat-airs** 审核同意后合并。 / Wait for **@Bat-airs** to approve the changes before merging.
 
-提交模型时，请提供可独立打开的 GLB，确保贴图已嵌入，并说明缺失素材或推定方向。不要把第三方包装图案声明成自己的原创作品，也不要添加个人隐私或凭据。
+`main` 要求 Pull Request 和代码所有者审核；新提交会使已有审核失效。仓库所有者保留管理员权限。
 
-原创贡献沿用本仓库对应的许可约定：模型与文档贡献适用 CC BY 4.0，Python 脚本适用 MIT；第三方包装元素仍按 [第三方权利说明](THIRD_PARTY_NOTICES.md) 处理。
+`main` requires pull requests and code-owner review. New commits dismiss existing approvals. The repository owner retains administrator privileges.
+
+文件名使用英文，说明提供中英双语。GLB 应能独立打开且贴图内嵌。请明确缺失素材或推定方向，不要添加个人隐私或凭据，也不要把第三方包装图案声明为自己的原创。
+
+Use English filenames and bilingual Chinese/English documentation. GLBs should open independently with embedded textures. Document missing references and inferred orientations. Do not include private information or credentials, or claim third-party package artwork as your own.
+
+原创贡献沿用对应许可：模型和文档为 CC BY 4.0，Python 脚本为 MIT；第三方元素按 [第三方权利说明](THIRD_PARTY_NOTICES.md) 处理。
+
+Original contributions follow the applicable project licenses: CC BY 4.0 for models and documentation, MIT for Python scripts. Third-party elements remain subject to the [third-party notices](THIRD_PARTY_NOTICES.md).

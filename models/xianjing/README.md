@@ -1,19 +1,36 @@
-# 仙静
+# 仙静 / Xianjing
 
-仙静 戊酸雌二醇片 药盒外观模型
+药盒外观模型。 / A 3D model of the medicine carton exterior.
 
-仙静.glb：独立药盒模型，六面贴图内嵌，可直接拖入GLB查看器。
-仙静.blend：Blender工程，贴图打包，含预览用相机和灯光。
-正面预览.png / 背面预览.png：模型实渲染。
+## 文件 / Files
 
-六面均使用你提供的扫描素材。正面旋转90度，使文字正常阅读。
-没有方位标注的窄面，按长宽比例推定方向：
-上：成份、规格、贮藏、包装说明，21.20 (2)。
-下：药品追溯码，21.20 (1)。
-左：中英文药名，21.21。
-右：商品条码6923703203438，21.21 (1)。
-其余正背面分别按明确的正面文件和粉色批号区背面图对应。
-上下及左右的最终方位没有实拍佐证，上述为建模时的推定。
+| 文件 / File | 用途 / Purpose |
+| --- | --- |
+| [xianjing.glb](xianjing.glb) | 仅含药盒，贴图内嵌，可独立预览。 / Carton only, with embedded textures for standalone viewing. |
+| [xianjing.blend](xianjing.blend) | Blender 工程，贴图打包，含相机和灯光。 / Blender project with packed textures, camera and lighting. |
+| [preview-front.png](preview-front.png) | 正面预览。 / Front render. |
+| [preview-back.png](preview-back.png) | 背面预览。 / Back render. |
+| textures/ | 独立贴图。 / Separate texture images. |
+| [build_model.py](build_model.py) | 从贴图重建模型与预览。 / Rebuild the model and renders from textures. |
+| [verify_model.py](verify_model.py) | 重新导入并验证 GLB。 / Reimport and validate the GLB. |
+| [verification.txt](verification.txt) | 自动验证结果。 / Automated verification report. |
 
-尺寸暂估为宽90 × 高71.5 × 厚20毫米，仅还原扫描比例，未提供实测尺寸。
-模型为闭合外包装，含轻微倒角，不含内部药板或可展开盒盖。
+## 素材与方向 / Sources and orientation
+
+六面使用扫描素材。正面按文件标注辨认，背面按内容辨认；四个窄面按比例推定为：上面为成份说明、下面为追溯码、左面为药名、右面为商品条码。窄面的最终方位缺少实拍佐证。
+
+All six faces use scans. The front follows its source label and the back was identified visually. Narrow panels were assigned by aspect ratio: composition on top, traceability code on bottom, product name on the left, and retail barcode on the right. These narrow-panel orientations are inferred without photographic confirmation.
+
+## 尺寸与结构 / Dimensions and structure
+
+估算尺寸（宽 × 高 × 厚）：**90 × 71.5 × 20 mm**。尺寸依据扫描比例估算，未提供实测标尺。
+
+Estimated dimensions (width × height × depth): **90 × 71.5 × 20 mm**. Scale is estimated from scan proportions; no physical measurements were supplied.
+
+模型为带轻微倒角的闭合药盒外观，不含内部药板、纸张厚度结构或可展开盒盖。
+
+The model is a closed carton with subtly beveled edges. It does not include internal blister packs, paperboard thickness or opening flaps.
+
+许可范围见仓库 [README](../../README.md) 和 [第三方权利说明](../../THIRD_PARTY_NOTICES.md)。
+
+See the repository [README](../../README.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md) for licensing scope.

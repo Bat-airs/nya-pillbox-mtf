@@ -2,7 +2,7 @@
 import bpy, json, struct
 from pathlib import Path
 root = Path(__file__).parent
-path = root/'仙静.glb'
+path = root/'xianjing.glb'
 raw = path.read_bytes()
 magic, version, total = struct.unpack_from('<4sII', raw)
 assert magic == b'glTF' and version == 2 and total == len(raw)
@@ -20,5 +20,5 @@ assert len(o.data.materials) == 6
 dims = sorted(round(v*1000, 1) for v in o.dimensions)
 assert dims == [20.0, 71.5, 90.0], dims
 report = f'VERIFY_OK: GLB reimported; {len(meshes)} mesh; 6 materials; {len(doc["images"])} embedded textures; dimensions {dims} mm; UV present'
-(root/'验证结果.txt').write_text(report+'\n', encoding='utf-8')
+(root/'verification.txt').write_text(report+'\n', encoding='utf-8')
 print(report)

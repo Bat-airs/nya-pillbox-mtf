@@ -1,26 +1,32 @@
-# 第三方权利与许可范围
+# 第三方权利与许可范围 / Third-party notices and licensing scope
 
-本仓库的 CC BY 4.0 许可仅适用于作者有权授权的原创贡献，以其存在相应权利为限；MIT 许可适用于 Python 脚本。
+CC BY 4.0 仅适用于作者有权授权的原创贡献，以其存在相应权利为限；MIT 适用于 Python 脚本。
 
-## 第三方包装元素
+CC BY 4.0 applies only to original contributions the author is entitled to license, to the extent applicable rights exist. MIT applies to Python scripts.
 
-以下内容不由本项目授予 CC BY 4.0 或 MIT 许可：
+## 不包含在授权中的元素 / Excluded elements
 
-- 补佳乐 / Progynova、色普龙 / Androcur、仙静、泰补 / Progynova 2 mg 包装中的第三方美术、版式、文字排版、商标及标志。
-- `models/*/textures/` 中对上述元素的扫描和复制，以及对其进行的裁切、旋转等处理。
-- `.glb`、`.blend` 文件和渲染预览图中包含的对应第三方元素。
+- 补佳乐 / Progynova、色普龙 / Androcur、仙静 / Xianjing、泰国补佳乐 / Thai Progynova 2 mg 包装中的第三方美术、版式、文字排版、商标和标志。 / Third-party artwork, layouts, typography, trademarks and logos on the packages of Progynova, Androcur, Xianjing and Thai Progynova 2 mg.
+- `models/*/textures/` 中上述元素的扫描、复制和裁切旋转等处理。 / Scans and reproductions of those elements in `models/*/textures/`, including cropped or rotated versions.
+- GLB、Blender 工程和渲染预览中嵌入的相关第三方元素。 / Corresponding third-party elements embedded in GLBs, Blender projects and rendered previews.
 
-上述内容的相关权利归各自权利人所有。扫描、贴图和格式转换不代表取得原包装设计的版权或品牌授权。本项目不授予任何第三方商标权，也不声称相关品牌认可本项目。
+相关权利归各自权利人所有。扫描和格式转换不等于取得原包装版权；本项目不授予第三方商标权，也不声称相关品牌认可本项目。
 
-许可排除说明仅用于界定本项目能够授予的权利，不代表已经获得第三方内容的发布或再使用授权。使用包含这些元素的资源时，需要有适用的法律依据或取得相应授权；本仓库的开放许可不能代替该依据。
+These rights belong to their respective holders. Scanning and format conversion do not transfer copyright in the original packaging. This project grants no third-party trademark rights and claims no brand endorsement.
 
-## 素材与处理记录
+以上说明仅界定本项目的授权范围，不代表已获得第三方内容的发布或再使用授权。使用这些元素需要适用的法律依据或相应授权，本项目许可不能替代。
 
-素材由 Bat-airs 提供并整理，模型和脚本由 Bat-airs 使用 Codex 辅助制作。
+These notices define the scope of the project's licenses; they do not establish permission to publish or reuse third-party content. Use of these elements requires an applicable legal basis or permission, which the project licenses do not replace.
 
-| 模型 | 包装素材及处理 |
+## 素材与处理记录 / Sources and processing
+
+素材由 Bat-airs 提供并整理，模型与脚本由 Bat-airs 使用 Codex 辅助制作。
+
+References were supplied and organized by Bat-airs. Models and scripts were created by Bat-airs with assistance from Codex.
+
+| 模型 / Model | 包装素材与处理 / References and processing |
 | --- | --- |
-| 补佳乐 | 六面包装扫描；按素材名中的正、背、上、下、右标注分配，新批号扫描分配到剩余左面；清理少量扫描边缘黑点 |
-| 色普龙 | 正、背、上、下四面图片；正面和上面旋转；缺少的左右端面使用素色纸面 |
-| 仙静 | 六面扫描；正面按文件名辨认，背面按内容辨认；四个窄面方位由比例推定 |
-| 泰补 | 正、背、上、下四面按文件名前缀对应；正面、背面及底面旋转；缺少的左右端面使用素色纸面 |
+| 补佳乐 / Progynova | 六面使用扫描素材，按原素材中的方位标注对应；批号面放在左侧，清理了少量扫描边缘黑点。 / All six faces use scans. Face assignments follow the source labels, with the batch/date panel on the left. Minor scan-edge artifacts were cleaned. |
+| 色普龙 / Androcur | 正、背、上、下使用原图，正面及顶面旋转 90°；缺少左右端面参考，使用素色纸面。 / Front, back, top and bottom use supplied images. Front and top were rotated 90°. Unreferenced left and right end panels use plain paper textures. |
+| 仙静 / Xianjing | 六面使用扫描素材。正面按文件标注辨认，背面按内容辨认；四个窄面按比例推定为：上面为成份说明、下面为追溯码、左面为药名、右面为商品条码。窄面的最终方位缺少实拍佐证。 / All six faces use scans. The front follows its source label and the back was identified visually. Narrow panels were assigned by aspect ratio: composition on top, traceability code on bottom, product name on the left, and retail barcode on the right. These narrow-panel orientations are inferred without photographic confirmation. |
+| 泰国补佳乐 / Thai Progynova | 泰国版补佳乐 Progynova 2 mg。正、背、上、下按原素材标注对应，正背面和底面旋转 90°。缺少左右端面参考，使用素色纸面；正背扫描比例略有差异，背图适配相同盒体。 / The Thai-market Progynova 2 mg package. Front, back, top and bottom follow the source labels; front, back and bottom were rotated 90°. Unreferenced left and right end panels use plain paper textures. The back scan has a slightly different aspect ratio and was fitted to the same carton. |

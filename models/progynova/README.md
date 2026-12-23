@@ -1,15 +1,36 @@
-# 补佳乐
+# 补佳乐 / Progynova
 
-补佳乐药盒三维模型
+药盒外观模型。 / A 3D model of the medicine carton exterior.
 
-补佳乐.blend：Blender 5.1 工程，含已打包贴图、灯光、相机。
-补佳乐.glb：通用模型，仅包含药盒，六面材质与贴图内嵌。
-正面预览.png / 背面预览.png：模型实渲染。
-textures：独立贴图。
-build_model.py：使用 textures 目录中贴图重建模型和预览。
-verify_model.py：重新导入并验证 GLB。
+## 文件 / Files
 
-模型尺寸估算为宽90 × 高91.4 × 厚19.3毫米。比例参考扫描图，未提供实测尺寸，不能作为精密尺寸依据。
-六面全部使用提供的扫描素材，清除了明显的扫描边缘黑点。
-正、背、上、下、右按素材文件名标注对应，新增的批号/生产日期/有效期面放在左侧。
-这是闭合的外包装展示模型，包含轻微边缘倒角；没有制作可展开盒盖、内部药板及纸张厚度结构。
+| 文件 / File | 用途 / Purpose |
+| --- | --- |
+| [progynova.glb](progynova.glb) | 仅含药盒，贴图内嵌，可独立预览。 / Carton only, with embedded textures for standalone viewing. |
+| [progynova.blend](progynova.blend) | Blender 工程，贴图打包，含相机和灯光。 / Blender project with packed textures, camera and lighting. |
+| [preview-front.png](preview-front.png) | 正面预览。 / Front render. |
+| [preview-back.png](preview-back.png) | 背面预览。 / Back render. |
+| textures/ | 独立贴图。 / Separate texture images. |
+| [build_model.py](build_model.py) | 从贴图重建模型与预览。 / Rebuild the model and renders from textures. |
+| [verify_model.py](verify_model.py) | 重新导入并验证 GLB。 / Reimport and validate the GLB. |
+| [verification.txt](verification.txt) | 自动验证结果。 / Automated verification report. |
+
+## 素材与方向 / Sources and orientation
+
+六面使用扫描素材，按原素材中的方位标注对应；批号面放在左侧，清理了少量扫描边缘黑点。
+
+All six faces use scans. Face assignments follow the source labels, with the batch/date panel on the left. Minor scan-edge artifacts were cleaned.
+
+## 尺寸与结构 / Dimensions and structure
+
+估算尺寸（宽 × 高 × 厚）：**90 × 91.4 × 19.3 mm**。尺寸依据扫描比例估算，未提供实测标尺。
+
+Estimated dimensions (width × height × depth): **90 × 91.4 × 19.3 mm**. Scale is estimated from scan proportions; no physical measurements were supplied.
+
+模型为带轻微倒角的闭合药盒外观，不含内部药板、纸张厚度结构或可展开盒盖。
+
+The model is a closed carton with subtly beveled edges. It does not include internal blister packs, paperboard thickness or opening flaps.
+
+许可范围见仓库 [README](../../README.md) 和 [第三方权利说明](../../THIRD_PARTY_NOTICES.md)。
+
+See the repository [README](../../README.md) and [third-party notices](../../THIRD_PARTY_NOTICES.md) for licensing scope.
