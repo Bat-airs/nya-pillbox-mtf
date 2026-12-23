@@ -87,9 +87,9 @@ Rebuilding updates the model and renders in that directory. Substitute another m
 
 Forks and pull requests are welcome. Changes submitted by contributors require approval from **@Bat-airs**. See the [contributing guide](CONTRIBUTING.md).
 
-## 许可与署名 / Licensing and attribution
+## 许可与使用 / Licensing and reuse
 
-- 作者有权授权的原创模型、UV、场景和文档贡献，以其存在相应权利为限，采用 [CC BY 4.0](LICENSE)。请署名 **Bat-airs**，链接本仓库并保留许可及修改说明。 / Original model, UV, scene and documentation contributions are licensed under [CC BY 4.0](LICENSE), to the extent the author holds applicable rights. Credit **Bat-airs**, link this repository, retain license information and indicate changes.
+- **CC0 1.0**：Bat-airs 将其有权授权的原创模型、UV、场景和文档贡献，以其存在相应权利为限，采用 [CC0 1.0](LICENSE) 公共领域贡献方式提供。允许复制、修改、再分发和商用，无需请求许可或署名；欢迎自愿署名。 / **CC0 1.0**: Bat-airs dedicates original model, UV, scene and documentation contributions to the public domain under [CC0 1.0](LICENSE), to the extent applicable rights are held. Copying, modification, redistribution and commercial use do not require permission or attribution. Credit is welcome but optional.
 - Python 脚本采用 [MIT 许可 / MIT License](LICENSE-MIT)。 / Python scripts use the [MIT License](LICENSE-MIT).
 - **第三方包装设计、文字排版、商标、标志及扫描贴图不在上述授权范围内**，包括嵌入模型、工程和预览图中的相关元素。 / **Third-party packaging artwork, typography, trademarks, logos and scans are excluded**, including these elements embedded in models, projects and renders. See [第三方权利说明 / Third-party notices](THIRD_PARTY_NOTICES.md).
 

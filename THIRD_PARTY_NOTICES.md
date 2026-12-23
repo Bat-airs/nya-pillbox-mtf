@@ -1,8 +1,8 @@
 # 第三方权利与许可范围 / Third-party notices and licensing scope
 
-CC BY 4.0 仅适用于作者有权授权的原创贡献，以其存在相应权利为限；MIT 适用于 Python 脚本。
+CC0 1.0 仅适用于 Bat-airs 有权授权的原创贡献，以其存在相应权利为限；MIT 适用于 Python 脚本。
 
-CC BY 4.0 applies only to original contributions the author is entitled to license, to the extent applicable rights exist. MIT applies to Python scripts.
+CC0 1.0 applies only to original contributions Bat-airs is entitled to dedicate, to the extent applicable rights exist. MIT applies to Python scripts.
 
 ## 不包含在授权中的元素 / Excluded elements
 

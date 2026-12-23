@@ -19,6 +19,6 @@ New models, texture corrections, documentation improvements and suggestions thro
 
 Use English filenames and bilingual Chinese/English documentation. GLBs should open independently with embedded textures. Document missing references and inferred orientations. Do not include private information or credentials, or claim third-party package artwork as your own.
 
-原创贡献沿用对应许可：模型和文档为 CC BY 4.0，Python 脚本为 MIT；第三方元素按 [第三方权利说明](THIRD_PARTY_NOTICES.md) 处理。
+原创贡献沿用对应许可：模型和文档为 CC0 1.0，Python 脚本为 MIT；第三方元素按 [第三方权利说明](THIRD_PARTY_NOTICES.md) 处理。
 
-Original contributions follow the applicable project licenses: CC BY 4.0 for models and documentation, MIT for Python scripts. Third-party elements remain subject to the [third-party notices](THIRD_PARTY_NOTICES.md).
+Original contributions follow the applicable project licenses: CC0 1.0 for models and documentation, MIT for Python scripts. Third-party elements remain subject to the [third-party notices](THIRD_PARTY_NOTICES.md).
