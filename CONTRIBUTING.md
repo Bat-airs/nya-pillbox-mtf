@@ -4,6 +4,16 @@
 
 New models, texture corrections, documentation improvements and suggestions through issues are welcome.
 
+## 加入我们，从手头已有的开始 / Join us with what you already have
+
+用手头的药盒、说明书、照片或扫描件，为小药盒收藏添一点素材吧！你可以拍摄包装各面、测量尺寸、补充不同地区或版本的信息，也可以修正模型、贴图和翻译。每一份贡献都欢迎。
+
+Use the cartons, leaflets, photos or scans you already have to add to our collection! Photograph the package faces, measure dimensions, document regional editions, or improve models, textures and translations. Contributions of every size are welcome.
+
+分享素材时，请尽量标明正、背、上、下、左、右六面，以及尺寸单位、包装地区和版本信息；缺失的面也可以注明。可先通过 [Issue](https://github.com/Bat-airs/nya-pillbox-mtf/issues) 分享素材或讨论想法。
+
+When sharing references, label the front, back, top, bottom, left and right faces where possible. Include measurement units, the package region and edition, and note any missing faces. You can start by sharing references or discussing an idea in an [issue](https://github.com/Bat-airs/nya-pillbox-mtf/issues).
+
 ## 提交修改 / Submitting changes
 
 1. Fork 本仓库并创建分支。 / Fork this repository and create a branch.

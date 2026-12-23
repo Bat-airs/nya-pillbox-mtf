@@ -83,6 +83,14 @@ Rebuilding updates the model and renders in that directory. Substitute another m
 
 ## 一起添置小药盒 / Contributing
 
+**加入我们，用你手头已有的东西，为这份小药盒收藏添上一份贡献吧！** 💊🎀 手边的药盒、说明书、清晰照片或扫描件，都可以成为新的素材。你可以分享包装各面的图片、补充尺寸和版本信息，也可以参与建模、修正贴图或完善翻译。每一份小小的贡献，都能让收藏更完整。
+
+**Join us and contribute with what you already have!** 💊🎀 A medicine carton, leaflet, clear photo or scan can become a new reference. Share pictures of the package faces, add measurements and edition details, make models, correct textures or improve translations. Every little contribution helps our collection grow.
+
+素材和建议可通过 [Issue](https://github.com/Bat-airs/nya-pillbox-mtf/issues) 分享；模型和文件修改可提交 Pull Request。
+
+Share references and suggestions through an [issue](https://github.com/Bat-airs/nya-pillbox-mtf/issues), or submit models and file changes through a pull request.
+
 欢迎 Fork 并提交 Pull Request，修改申请须经 **@Bat-airs** 审核同意。步骤见 [贡献指南 / Contributing guide](CONTRIBUTING.md)。
 
 Forks and pull requests are welcome. Changes submitted by contributors require approval from **@Bat-airs**. See the [contributing guide](CONTRIBUTING.md).
