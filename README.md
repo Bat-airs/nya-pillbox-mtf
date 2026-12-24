@@ -41,12 +41,6 @@ Curated by [Bat-airs](https://github.com/Bat-airs), with **GLB models, Blender p
 
 [背面预览 / Back preview](models/thai-progynova/preview-back.png) · [模型说明 / Model notes](models/thai-progynova/README.md)
 
-## 只想转着看看？ / Just want to look around?
-
-1. 下载所需的 `.glb`；在 GitHub 文件页点击 **Download raw file**，或下载整个仓库 ZIP。 / Download a `.glb` using **Download raw file** on its GitHub page, or download the repository ZIP.
-2. 打开 [glTF Viewer](https://gltf-viewer.donmccurdy.com/)，拖入 GLB。 / Open [glTF Viewer](https://gltf-viewer.donmccurdy.com/) and drop in the GLB.
-3. 拖动旋转，滚轮缩放。 / Drag to rotate and scroll to zoom.
-
 GLB 中已内嵌贴图，无需额外下载纹理；Blender 工程也已打包贴图。
 
 GLB textures are embedded, so no separate textures are needed. Blender projects also include packed textures.
